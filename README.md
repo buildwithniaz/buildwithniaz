@@ -56,18 +56,12 @@ CTF lab           Linux-based practice environment for beginners
 <br>
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=buildwithniaz&show_icons=true&hide_border=true&hide_rank=true&bg_color=0d1117&title_color=7EE787&text_color=8B949E&icon_color=7EE787" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=buildwithniaz&layout=compact&hide_border=true&bg_color=0d1117&title_color=7EE787&text_color=8B949E" alt="Top languages" />
+  <img height="150" src="https://github-readme-stats.shion.dev/api?username=buildwithniaz&show_icons=true&hide_border=true&hide_rank=true&bg_color=0d1117&title_color=7EE787&text_color=8B949E&icon_color=7EE787" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.shion.dev/api/top-langs/?username=buildwithniaz&layout=compact&hide_border=true&bg_color=0d1117&title_color=7EE787&text_color=8B949E" alt="Top languages" />
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=buildwithniaz&hide_border=true&background=0d1117&ring=7EE787&fire=7EE787&currStreakLabel=7EE787&sideLabels=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" />
-</div>
-
-### Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=buildwithniaz&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub trophies" />
 </div>
 
 ### Top contributed repos
