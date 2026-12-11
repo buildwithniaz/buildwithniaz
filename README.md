@@ -17,6 +17,7 @@
 - 🧪 I care about honest results: if a strategy shows no edge, the repo says so
 - 🌱 Learning more about data engineering, backtesting rigour and clean architecture
 - 💬 Ask me about Python, Java, or algorithmic trading research
+- 🤝 Open to collaborating on Python and quant research projects
 
 ## 🛠️ Tech stack
 
