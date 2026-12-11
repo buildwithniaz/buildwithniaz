@@ -1,92 +1,113 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Niaz+Mahmud;CSE+Undergrad+%40+Green+University+Bangladesh;Ethical+Hacker+%C2%B7+CTF+Player+%C2%B7+OSINT;AI+Olympiad+Problem+Designer;Building+ideas+into+reality" alt="Typing intro" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:003b00&height=200&section=header&text=NIAZ%20MAHMUD&fontSize=60&fontColor=39FF14&animation=twinkling&desc=root@buildwithniaz:~%23&descAlignY=72&descSize=18&fontAlignY=40" alt="NIAZ MAHMUD banner" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=39FF14&center=true&vCenter=true&width=700&lines=%3E+Initializing+profile...;%3E+Ethical+Hacker+%7C+CTF+Player+%7C+OSINT;%3E+picoCTF+2025+%E2%80%94+Global+Rank+%232069;%3E+Leading+Team+Bug_Tokai;%3E+Access+granted.+Welcome+%F0%9F%91%BE" alt="Typing intro" />
 
 <p>
-  <img src="https://img.shields.io/badge/Based_in-Dhaka%2C_Bangladesh-2F81F7?style=flat-square" alt="Location" />
-  <img src="https://img.shields.io/badge/Focus-Cyber_Security_%26_AI-2F81F7?style=flat-square" alt="Focus" />
-  <img src="https://komarev.com/ghpvc/?username=buildwithniaz&style=flat-square&color=2F81F7&label=Profile+views" alt="Profile views" />
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-39FF14?style=for-the-badge&labelColor=000000" alt="Status" />
+  <img src="https://img.shields.io/badge/LOCATION-DHAKA_BD-39FF14?style=for-the-badge&labelColor=000000" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=buildwithniaz&style=for-the-badge&color=39FF14&label=VISITORS" alt="Visitors" />
 </p>
 
 </div>
 
-## 🧑‍💻 About me
+## `> whoami`
 
-I'm a **Computer Science & Engineering undergraduate** at Green University Bangladesh, working where **cyber security, AI and STEM education** meet.
+```bash
+┌──(niaz㉿buildwithniaz)-[~]
+└─$ whoami --verbose
 
-- 🛡️ Ethical hacking, **OSINT** and **Capture The Flag** competitions
-- 🤖 **IBM-certified** in AI Fundamentals: NLP, computer vision, ML, deep learning and ethical AI (hands-on with IBM Watson Studio)
-- 🧩 Design problems and run training for national **Olympiads** in Bangladesh
-- 📈 Building research-grade **crypto signal tooling** in Python, with honest walk-forward testing
-- 🤝 Open to collaborating on security, AI and Python projects
+name        : Niaz Mahmud
+role        : CSE Undergraduate @ Green University Bangladesh
+focus       : [ethical_hacking, osint, ctf, artificial_intelligence]
+certified   : IBM — Artificial Intelligence Fundamentals
+building    : research-grade crypto signal tooling in Python
+mission     : strengthen STEM & cyber security education in Bangladesh
+status      : open to collaborate on security / AI / Python projects
+```
 
-## 🏆 Highlights
+## `> cat achievements.log`
 
-| | |
-|---|---|
-| 🚩 **picoCTF 2025** | Ranked **#2069 globally** |
-| 🎖️ **Cyber Raid** (Bangladesh Army) | Placed **105th** |
-| 👥 **Team Bug_Tokai** | Team lead in national cyber security competitions |
-| 🐧 **CTF practice lab** | Built a Linux-based CTF practice environment for beginners |
-| 🧠 **Bangladesh AI Olympiad** | Designed AI challenges used in training camps |
-| 📜 **IBM** | Artificial Intelligence Fundamentals credential |
+```diff
++ [picoCTF 2025]        Global rank #2069
++ [Cyber Raid]          Placed 105th — hosted by Bangladesh Army
++ [Team Bug_Tokai]      Team lead in national cyber security competitions
++ [CTF Lab]             Built a Linux-based CTF practice environment for beginners
++ [BD AI Olympiad]      Designed AI challenges used in training camps
++ [IBM]                 Artificial Intelligence Fundamentals credential
+```
 
-## 🛠️ Tech stack
+## `> ls ~/arsenal`
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,linux,kali,bash,git,github,vscode&theme=dark" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=kali,linux,bash,python,java,git,github,vscode&theme=dark" alt="Arsenal" />
 </p>
 
-- **Security:** Ethical hacking · OSINT · CTF · Networking fundamentals · Linux command line & tools
-- **AI:** NLP · Computer vision · Machine learning · Deep learning · Chatbots · IBM Watson Studio
+```yaml
+security : [ethical_hacking, osint, ctf, networking, linux_tooling]
+ai       : [nlp, computer_vision, machine_learning, deep_learning, chatbots, ibm_watson_studio]
+```
 
-## 🚀 Projects
+## `> ls ~/projects`
 
-| Project | Description | Stack |
+| Repo | Description | Stack |
 |---|---|---|
-| [**crypto-trading-signal**](https://github.com/buildwithniaz/crypto-trading-signal) | Signal-only crypto research framework with point-in-time data, realistic costs, strict walk-forward tests and a hash-chained trial log. | Python |
-| [**crypto-futures-signal-bot**](https://github.com/buildwithniaz/crypto-futures-signal-bot) | Signal bot for crypto futures markets. | Python |
+| [**crypto-trading-signal**](https://github.com/buildwithniaz/crypto-trading-signal) | Signal-only crypto research framework: point-in-time data, realistic costs, strict walk-forward tests, hash-chained trial log. | ![Python](https://img.shields.io/badge/-Python-000000?style=flat-square&logo=python&logoColor=39FF14) |
+| [**crypto-futures-signal-bot**](https://github.com/buildwithniaz/crypto-futures-signal-bot) | Signal bot for crypto futures markets. | ![Python](https://img.shields.io/badge/-Python-000000?style=flat-square&logo=python&logoColor=39FF14) |
 
-## 🌍 Community & leadership
+## `> cat ops_history.txt`
 
 <details>
-<summary><b>Olympiads & competitions</b> (click to expand)</summary>
+<summary><code>[+] Olympiads & competitions — click to decrypt</code></summary>
 
-- **Core Team Member, National High School Programming Contest (NHSPC):** event operations, logistics and coordination with problem setters and judges
-- **Academic Team Member, Bangladesh AI Olympiad (BDAIO):** designed AI challenges and competition problems, ran workshops
-- **Academic Team Member, Bangladesh Math Olympiad (BDMO):** prepared problem sets, evaluated solutions, mentored participants
-- **Core Team Member, Bangladesh Wildlife Olympiad:** workshops and competition questions on conservation
-- **Core Volunteer, Bangladesh Junior Science Olympiad (BDJSO):** district and national-level organizing
-- **Event Management, Bangladesh Health Olympiad:** logistics, stage management and volunteer coordination
+```
+NHSPC   :: Core Team Member      — event ops, logistics, problem-setter & judge coordination
+BDAIO   :: Academic Team Member  — designed AI challenges & competition problems, ran workshops
+BDMO    :: Academic Team Member  — prepared problem sets, evaluated solutions, mentored students
+Wildlife Olympiad :: Core Team   — conservation workshops & competition questions
+BDJSO   :: Core Volunteer        — district & national-level organizing
+Health Olympiad   :: Event Mgmt  — logistics, stage management, volunteer coordination
+```
 
 </details>
 
 <details>
-<summary><b>Organizations</b> (click to expand)</summary>
+<summary><code>[+] Organizations — click to decrypt</code></summary>
 
-- **General Secretary, Uddog (social welfare organization):** led food distribution, education support and medical aid projects
-- **General Secretary, SSDC Science Club:** ran science events, exhibitions and workshops to promote STEM
+```
+Uddog (Social Welfare)  :: General Secretary — food, education & medical aid projects
+SSDC Science Club       :: General Secretary — science events, exhibitions & STEM workshops
+```
 
 </details>
 
-## 📊 GitHub stats
+## `> ./stats.sh`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=buildwithniaz&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=buildwithniaz&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=buildwithniaz&show_icons=true&hide_border=true&count_private=true&bg_color=000000&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=buildwithniaz&layout=compact&hide_border=true&bg_color=000000&title_color=39FF14&text_color=C9D1D9" alt="Top languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=buildwithniaz&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=buildwithniaz&hide_border=true&background=000000&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=39FF14&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=003B00" alt="GitHub streak" />
 </div>
 
-## 🤝 Connect
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=buildwithniaz&bg_color=000000&color=39FF14&line=39FF14&point=FFFFFF&area=true&area_color=003B00&hide_border=true" alt="Activity graph" width="100%" />
+</div>
+
+## `> ssh connect`
 
 <p>
-  <a href="https://www.linkedin.com/in/niaz-mahmud24434"><img src="https://img.shields.io/badge/LinkedIn-Niaz_Mahmud-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/buildwithniaz"><img src="https://img.shields.io/badge/GitHub-buildwithniaz-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/niaz-mahmud24434"><img src="https://img.shields.io/badge/LinkedIn-Niaz_Mahmud-39FF14?style=for-the-badge&logo=linkedin&logoColor=39FF14&labelColor=000000" alt="LinkedIn" /></a>
+  <a href="https://github.com/buildwithniaz"><img src="https://img.shields.io/badge/GitHub-buildwithniaz-39FF14?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=000000" alt="GitHub" /></a>
 </p>
 
 <div align="center">
-  <sub>🚩 Always up for a good CTF challenge.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003b00,100:000000&height=100&section=footer" alt="footer" width="100%" />
+
+<code>[ session terminated — always up for a good CTF challenge 🚩 ]</code>
+
 </div>
