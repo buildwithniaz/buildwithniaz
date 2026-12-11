@@ -27,7 +27,11 @@ CTF lab           Linux-based practice environment for beginners
 
 ### Tools
 
-<img src="https://skillicons.dev/icons?i=kali,linux,bash,python,java,git&theme=dark" alt="Kali, Linux, Bash, Python, Java, Git" />
+<img src="https://skillicons.dev/icons?i=kali,linux,bash,python,java,git,postgres,docker,githubactions&theme=dark" alt="Kali, Linux, Bash, Python, Java, Git, PostgreSQL, Docker, GitHub Actions" />
+
+**Trading bot stack**
+
+![pandas](https://img.shields.io/badge/pandas-0d1117?style=flat-square&logo=pandas&logoColor=7EE787) ![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=flat-square&logo=numpy&logoColor=7EE787) ![Matplotlib](https://img.shields.io/badge/Matplotlib-0d1117?style=flat-square) ![CCXT](https://img.shields.io/badge/CCXT-0d1117?style=flat-square) ![Binance API](https://img.shields.io/badge/Binance_API-0d1117?style=flat-square&logo=binance&logoColor=7EE787) ![TimescaleDB](https://img.shields.io/badge/TimescaleDB-0d1117?style=flat-square&logo=postgresql&logoColor=7EE787) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0d1117?style=flat-square&logo=sqlalchemy&logoColor=7EE787) ![Alembic](https://img.shields.io/badge/Alembic-0d1117?style=flat-square) ![Pydantic](https://img.shields.io/badge/Pydantic-0d1117?style=flat-square&logo=pydantic&logoColor=7EE787) ![HTTPX](https://img.shields.io/badge/HTTPX-0d1117?style=flat-square) ![Telegram Bot](https://img.shields.io/badge/Telegram_Bot-0d1117?style=flat-square&logo=telegram&logoColor=7EE787) ![pytest](https://img.shields.io/badge/pytest-0d1117?style=flat-square&logo=pytest&logoColor=7EE787) ![Ruff](https://img.shields.io/badge/Ruff-0d1117?style=flat-square&logo=ruff&logoColor=7EE787) ![mypy](https://img.shields.io/badge/mypy-0d1117?style=flat-square) ![uv](https://img.shields.io/badge/uv-0d1117?style=flat-square&logo=uv&logoColor=7EE787) ![Claude Code](https://img.shields.io/badge/Claude_Code-0d1117?style=flat-square&logo=claude&logoColor=7EE787)
 
 ### Tech stack
 
