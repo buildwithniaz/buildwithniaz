@@ -50,9 +50,7 @@
 
 <p>
   <a href="https://github.com/buildwithniaz"><img src="https://img.shields.io/badge/GitHub-buildwithniaz-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <!-- Add your links, e.g.:
-  <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  -->
+  <a href="https://www.linkedin.com/in/niaz-mahmud24434"><img src="https://img.shields.io/badge/LinkedIn-Niaz_Mahmud-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <div align="center">
