@@ -42,9 +42,17 @@ An AutoCAD house drawing turned into a 3D game you can walk through.
 A signal-only crypto research framework with point-in-time data, realistic costs and strict
 walk-forward testing.
 
+<a href="https://github.com/buildwithniaz/crypto-trading-signal">
+  <img src="assets/thumb-crypto-trading-signal.jpg" alt="Crypto Trading Signal: a strategy test lab and Telegram signals" width="600">
+</a>
+
 ### [crypto-futures-signal-bot](https://github.com/buildwithniaz/crypto-futures-signal-bot)
 
 A manual-only Binance Futures signal engine with Telegram alerts.
+
+<a href="https://github.com/buildwithniaz/crypto-futures-signal-bot">
+  <img src="assets/thumb-crypto-futures-signal-bot.jpg" alt="Crypto Futures Signal Bot: a market scanner and Telegram alerts" width="600">
+</a>
 
 ## Toolbox
 
