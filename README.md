@@ -28,6 +28,15 @@ help design problems for Olympiads in Bangladesh.
 
 ## What I've built
 
+### [LogSentry](https://github.com/buildwithniaz/LogSentry)
+
+A cyber security tool that finds break-ins in Linux and web server logs: password guessing,
+account takeover and web attacks, mapped to MITRE ATT&CK.
+
+<a href="https://github.com/buildwithniaz/LogSentry">
+  <img src="https://raw.githubusercontent.com/buildwithniaz/LogSentry/main/docs/images/thumbnail.jpg" alt="LogSentry: finds the break-in hiding in your server logs" width="600">
+</a>
+
 ### [Blueprint2Play](https://github.com/buildwithniaz/Blueprint2Play)
 
 An AutoCAD house drawing turned into a 3D game you can walk through.
