@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/niaz-mahmud24434"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=7ee787" alt="LinkedIn"></a>
-  <a href="https://facebook.com/aitoniaz"><img src="https://img.shields.io/badge/Facebook-0d1117?style=flat-square&logo=facebook&logoColor=7ee787" alt="Facebook"></a>
-  <a href="https://instagram.com/niaz_._mahmud"><img src="https://img.shields.io/badge/Instagram-0d1117?style=flat-square&logo=instagram&logoColor=7ee787" alt="Instagram"></a>
+  <a href="https://www.linkedin.com/in/niaz-mahmud24434"><img src="https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://facebook.com/aitoniaz"><img src="https://img.shields.io/badge/Facebook-21262d?style=for-the-badge" alt="Facebook"></a>
+  <a href="https://instagram.com/niaz_._mahmud"><img src="https://img.shields.io/badge/Instagram-21262d?style=for-the-badge" alt="Instagram"></a>
 </p>
 
 Hi, I'm Niaz. I'm a CSE undergraduate at Green University Bangladesh, practising offensive
