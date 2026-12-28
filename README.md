@@ -43,7 +43,7 @@ A signal-only crypto research framework with point-in-time data, realistic costs
 walk-forward testing.
 
 <a href="https://github.com/buildwithniaz/crypto-trading-signal">
-  <img src="assets/thumb-crypto-trading-signal.jpg" alt="Crypto Trading Signal: a strategy test lab and Telegram signals" width="600">
+  <img src="assets/thumb-crypto-trading-signal.jpg" alt="Crypto Trading Signal: test it before you trust it" width="600">
 </a>
 
 ### [crypto-futures-signal-bot](https://github.com/buildwithniaz/crypto-futures-signal-bot)
@@ -51,7 +51,7 @@ walk-forward testing.
 A manual-only Binance Futures signal engine with Telegram alerts.
 
 <a href="https://github.com/buildwithniaz/crypto-futures-signal-bot">
-  <img src="assets/thumb-crypto-futures-signal-bot.jpg" alt="Crypto Futures Signal Bot: a market scanner and Telegram alerts" width="600">
+  <img src="assets/thumb-crypto-futures-signal-bot.jpg" alt="Futures Signal Bot: it scans, you decide" width="600">
 </a>
 
 ## Toolbox
