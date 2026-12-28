@@ -28,6 +28,16 @@ help design problems for Olympiads in Bangladesh.
 
 ## What I've built
 
+### [PhreakWatch](https://github.com/buildwithniaz/PhreakWatch)
+
+Finds attacks on mobile phone networks (SS7 and Diameter), like the ones that steal bank codes from
+text messages. Attack a simulated operator yourself and watch each attack get caught.
+**[Try it in your browser →](https://buildwithniaz.github.io/PhreakWatch/)**
+
+<a href="https://github.com/buildwithniaz/PhreakWatch">
+  <img src="https://raw.githubusercontent.com/buildwithniaz/PhreakWatch/main/docs/images/thumbnail.jpg" alt="PhreakWatch: attack a phone network, watch it get caught" width="600">
+</a>
+
 ### [LogSentry](https://github.com/buildwithniaz/LogSentry)
 
 A cyber security tool that finds break-ins in Linux and web server logs: password guessing,
